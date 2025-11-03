@@ -1,0 +1,72 @@
+{
+	"folders": [
+		{
+			"path": hello-world
+		
+		}
+	],
+	"settings": {}
+}
+sys.path.append('/path/to/acl-anthology/bin')
+import anthology
+anthology.download('2024')
+anthology.update_index()
+anthology.get_papers('2024.acl-main')
+anthology.get_citations('2024.acl-main.1')
+anthology.get_references('2024.acl-main.1')
+#create a virtual environment
+python -m venv venv
+#activate the virtual environment
+#on Windows
+venv\Scripts\activate
+#on MacOS/Linux
+source venv/bin/activate
+#install required packages
+pip install -r requirements.txt
+#run the main script
+python main.py
+run tests
+python -m unittest discover tests
+anthology.get_authors('2024.acl-main')
+anthology.get_venues('2024')
+anthology.search_papers('natural language processing')
+anthology.get_paper('2024.acl-main.1')
+anthology.get_paper_pdf('2024.acl-main.1')
+anthology.get_paper_metadata('2024.acl-main.1')
+anthology.get_institutions('2024')
+anthology.get_keywords('2024.acl-main')
+anthology.get_conferences('2024')
+
+anthology.get_journals('2024')
+anthology.get_book_chapters('2024')
+anthology.get_proceedings('2024.acl-main')
+anthology.get_datasets('2024')
+anthology.get_code_repositories('2024')
+anthology.get_awards('2024.acl-main')
+anthology.get_sessions('2024.acl-main')
+anthology.get_tutorials('2024.acl-main')
+anthology.get_workshops('2024.acl-main')
+anthology.get_posters('2024.acl-main')
+anthology.get_demo_papers('2024.acl-main')
+anthology.get_supplementary_materials('2024.acl-main.1')
+anthology.get_citation_count('2024.acl-main.1')
+anthology.get_reference_count('2024.acl-main.1')
+python
+
+
+import sys
+sys.path.append('/path/to/acl-anthology/bin')
+import anthology
+anthology.download('2024')
+anthology.update_index()
+anthology.get_papers('2024.acl-main')
+anthology.get_citations('2024.acl-main.1')
+anthology.get_references('2024.acl-main.1')		
+run python script
+python script.py
+
+# hello-world main.py
+__version__ = '0.01'
+__author__ = 'Eigenaar'
+__license__ = 'MIT'	
+__description__ = 'A simple hello world project'
